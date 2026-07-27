@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1095171391706",
+    "project_id": "lavarapido-bfed1",
+    "storage_bucket": "lavarapido-bfed1.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1095171391706:android:6e2daae8ce19b34c6f65e3",
+        "android_client_info": {
+          "package_name": "com.lavarapido.lavarapido"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDxBAabgqp-fvOoIPF8xCm_Vt-OqJRVQUg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
